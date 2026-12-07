@@ -17,7 +17,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="h-screen w-screen flex flex-col items-center justify-center">
+    <main className="flex flex-1 flex-col items-center justify-center">
       <div className="flex flex-col items-start gap-8">
         <h1 className="text-4xl font-extrabold">~ ❯ ls -l</h1>
         <div className="flex w-full flex-col">
@@ -35,6 +35,6 @@ export default function Home() {
           ~ ❯{" "}
         </h1>
       </div>
-    </div>
+    </main>
   );
 }
