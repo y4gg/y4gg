@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
 import "./globals.css";
 
@@ -30,11 +31,14 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <header className="site-header flex min-h-13 justify-between gap-4 border-b font-mono">
-          <Link
-            href="/"
-            className="flex items-center px-4 text-2xl font-black tracking-tighter underline-offset-4 hover:underline sm:px-8"
-          >
-            y4.gg
+          <Link href="/" className="flex items-center px-4 sm:px-8">
+            <Image
+              src="/y4logo.svg"
+              alt="y4.gg"
+              width={32}
+              height={32}
+              loading="eager"
+            />
           </Link>
           <a
             href="https://account.y4.gg"
