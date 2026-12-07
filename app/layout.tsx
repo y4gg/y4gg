@@ -29,24 +29,18 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <header className="site-header flex items-center justify-between gap-4 border-b-[3px] p-4 font-mono sm:px-8">
+        <header className="site-header flex min-h-13 justify-between gap-4 border-b-[3px] font-mono">
           <Link
             href="/"
-            className="text-2xl font-black tracking-tighter underline-offset-4 hover:underline"
+            className="flex items-center px-4 text-2xl font-black tracking-tighter underline-offset-4 hover:underline sm:px-8"
           >
             y4.gg
           </Link>
           <a
             href="https://account.y4.gg"
-            className="account-link inline-flex min-h-11 items-center border-2 text-sm font-bold"
+            className="flex items-center gap-2 border-l-2 px-4 text-sm font-bold underline-offset-4 hover:underline sm:px-8"
           >
-            <span className="px-3">y4accounts</span>
-            <span
-              aria-hidden="true"
-              className="grid w-10 place-items-center self-stretch border-l-2 text-xl leading-none"
-            >
-              ↗
-            </span>
+            y4accounts <span aria-hidden="true">↗</span>
           </a>
         </header>
         {children}

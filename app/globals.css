@@ -27,23 +27,7 @@ body {
 
 .site-header a:focus-visible {
   outline: 2px solid var(--foreground);
-  outline-offset: 5px;
-}
-
-.account-link {
-  background: #ffe252;
-  color: #171717;
-  box-shadow: 4px 4px 0 var(--foreground);
-}
-
-.account-link:hover {
-  translate: 2px 2px;
-  box-shadow: 2px 2px 0 var(--foreground);
-}
-
-.account-link:active {
-  translate: 4px 4px;
-  box-shadow: none;
+  outline-offset: -4px;
 }
 
 .animated-link {
